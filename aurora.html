@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>أورورا | AURORA Entertainment</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#081433;--nv:#0d1f4d;--card:#12285e;--lt:#1b3a7a;--gold:#d4af37;--g2:#f3dc8a;--tx:#e8edf8;--mu:#9fb0d3;--ln:rgba(212,175,55,.3);color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;font-family:Cairo,system-ui,sans-serif}
+body{background:var(--bg);color:var(--tx);font-size:14px;line-height:1.7;overflow-x:hidden}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;justify-content:space-between;align-items:center;padding:10px 5vw;background:var(--nv);border-bottom:1px solid var(--ln)}
+.logo{font-weight:700;font-size:17px;letter-spacing:.12em;color:var(--gold);text-decoration:none}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{color:var(--tx);text-decoration:none;font-size:12.5px;padding:5px 11px;border:1px solid transparent;border-radius:6px}
+.links a:hover,.links a.on{color:var(--gold);border-color:var(--gold);background:var(--lt)}
+.bg{display:none;background:none;border:1px solid var(--ln);color:var(--gold);padding:3px 11px;font-size:18px;border-radius:6px}
+.page{display:none;max-width:1000px;margin:0 auto;padding:26px 5vw 50px}.page.on{display:block;animation:in .4s}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+h1{font-size:clamp(26px,5.5vw,42px);line-height:1.35}h2{font-size:18px;color:var(--gold);margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--ln)}h3{font-size:15px;color:var(--g2);margin-bottom:4px}
+.gold{color:var(--gold)}
+.hero{text-align:center;padding:50px 10px 34px;background:radial-gradient(ellipse at 50% 0,var(--lt),transparent 70%)}
+.hero p{color:var(--mu);max-width:560px;margin:12px auto 20px}
+.btn{display:inline-block;border:0;cursor:pointer;text-decoration:none;font-weight:700;font-size:13px;color:#1a1405;padding:9px 20px;border-radius:6px;background:linear-gradient(135deg,#b8902a,var(--g2),#b8902a)}
+.btn.o{background:none;color:var(--gold);border:1px solid var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:18px;margin-bottom:16px}.grid .card{margin:0}
+.card p,.card li{color:var(--mu);font-size:13px}.card ol{margin:6px 18px 0 0}
+.prz{background:rgba(212,175,55,.1);border-right:3px solid var(--gold);padding:10px 14px;border-radius:6px;margin:10px 0;font-size:13px}
+.tag{display:inline-block;font-size:11.5px;color:var(--gold);border:1px solid var(--ln);border-radius:20px;padding:0 10px;margin:2px 0 6px}
+label{display:block;font-size:12px;color:var(--mu);margin:12px 0 4px}
+input,select,textarea{width:100%;padding:9px 12px;background:var(--bg);border:1px solid var(--lt);border-radius:6px;color:#fff;font-size:13px}
+input:focus,select:focus{outline:none;border-color:var(--gold)}
+form{max-width:560px;margin:0 auto}
+.chk{display:flex;gap:8px;align-items:flex-start;color:var(--mu);margin-top:14px}.chk input{width:auto;margin-top:6px}
+.msg{display:none;margin:14px 0;padding:10px;border-radius:6px;font-size:13px}.msg.err{display:block;color:#ffb4a8;border:1px solid #a0483a}.msg.ok{display:block;color:var(--g2);border:1px solid var(--ln)}
+.ctr{text-align:center}.note{font-size:12px;color:var(--mu);margin-top:10px}
+footer{text-align:center;padding:26px;border-top:1px solid var(--ln);color:var(--mu);font-size:12px}
+@media(max-width:900px){.bg{display:block}.links{display:none;position:absolute;top:100%;right:0;left:0;flex-direction:column;background:var(--nv);padding:12px 5vw;border-bottom:1px solid var(--ln)}.links.open{display:flex}}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--lt);flex-wrap:wrap}.row small{color:var(--mu)}.bt{padding:3px 10px;font-size:12px;border-radius:5px;border:0;cursor:pointer;color:#fff;background:var(--lt);margin-inline-start:4px}.ok2{background:#2a9d8f}.no2{background:#e63946}.vs{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;align-items:stretch}.side{flex:1;min-width:170px;max-width:260px;background:var(--bg);border:1px solid var(--lt);border-radius:10px;padding:12px;text-align:center}.side img{width:100%;height:170px;object-fit:cover;border-radius:8px;border:1px solid var(--gold);margin-bottom:8px;background:var(--nv)}.big{font-size:24px;font-weight:700;color:var(--gold)}.vsb{align-self:center;font-size:20px;font-weight:700;color:var(--gold)}.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.gal figure{margin:0;background:var(--bg);border:1px solid var(--lt);border-radius:8px;overflow:hidden;text-align:center;font-size:12px}.gal img{width:100%;height:120px;object-fit:cover}.flor{text-align:center;border:1px solid var(--gold);border-radius:12px;padding:14px;margin-bottom:16px;background:linear-gradient(135deg,var(--card),var(--bg))}.late{border:1px solid #e63946;background:rgba(230,57,70,.12);border-radius:8px;padding:10px;margin-top:10px}.vb{display:block;width:100%;text-align:start;margin-top:6px;padding:8px 12px;background:var(--bg);color:var(--tx);border:1px solid var(--lt);border-radius:6px;cursor:pointer;font-size:13px}.vb:hover{border-color:var(--gold)}.hid{display:none}</style></head><body>
+<nav><a class="logo" href="#home">✦ AURORA</a><button class="bg" id="bg" aria-label="القائمة">☰</button>
+<div class="links" id="lk"><a href="#home">الرئيسية</a><a href="#enroll">الترسيم</a><a href="#jobs">التوظيف</a><a href="#night">AURORA NIGHT</a><a href="#mc">AURORA MC</a><a href="#portal">بوابة الأعضاء 🔒</a><a href="#rules">الشروط</a><a href="#contact">تواصل</a></div></nav>
+
+<div class="page" id="home">
+<div class="hero"><div class="tag">شركة أورورا للترفيه</div><h1>حيث يلتقي التميّز <span class="gold">بالتقدير</span></h1><p>نصنع نجوم الجيل القادم. ترسّم معنا كفنان، أو انضم لطاقم الشركة، وتنافس في حفل AURORA NIGHT وبرنامج AURORA MC الأسبوعي.</p><a class="btn" href="#enroll">قدّم على الترسيم</a> <a class="btn o" href="#jobs">التوظيف</a></div>
+<div class="grid">
+<div class="card"><h3>🎤 الترسيم</h3><p>ادخل شركتنا وصِر فنانًا في أورورا. كل اللي تحتاجه حساب إنستغرام.</p></div>
+<div class="card"><h3>🏆 AURORA NIGHT</h3><p>حفل الجوائز الكبرى على نظام MAMA وMMA. الترشيح عن طريق الشركات والتصويت من الفانز. الحفل يوم <b>1/1/2027</b>.</p></div>
+<div class="card"><h3>🎶 AURORA MC</h3><p>برنامج موسيقي أسبوعي كل يوم خميس، والتصويت من أول الأسبوع للخميس.</p></div></div></div>
+
+<div class="page" id="enroll"><h2>🎤 الترسيم في شركة أورورا</h2>
+<form id="ef" novalidate><p class="note" style="margin:0 0 6px">بتصير مغنّي في شركتنا بعد قبول طلبك. قبل ما تجي، بس حط حسابك على إنستغرام.</p>
+<label for="ei">حسابك على إنستغرام</label><input id="ei" dir="ltr" placeholder="@username" autocapitalize="none">
+<div class="card" style="margin-top:14px"><b class="gold">شروط الترسيم</b><ol><li>متابعة حساب الشركة.</li><li>التفاعل مع جميع المنشورات.</li><li>يُمنع منعًا باتًا أن يترسّم أي شخص من شركتنا في شركة أخرى، وسيتم كشف ذلك.</li><li>يُمنع التأخر في تسليم المشروع بدون سبب.</li></ol></div>
+<label class="chk"><input type="checkbox" id="ec"><span>أتعهد بالالتزام بشروط الترسيم.</span></label>
+<div class="msg" id="em"></div><button class="btn" style="width:100%;margin-top:12px" id="eb">إرسال طلب الترسيم</button>
+<div class="card" style="margin-top:18px"><b class="gold">تحقّق من حالة طلبك</b><label for="si">حسابك على إنستغرام</label><input id="si" dir="ltr" placeholder="@username" autocapitalize="none"><div style="margin-top:8px"><button type="button" class="btn o" id="sb1">طلب الترسيم</button> <button type="button" class="btn o" id="sb2">طلب التوظيف</button></div><div class="msg" id="sm"></div></div></form></div>
+
+<div class="page" id="jobs"><h2>💼 التوظيف في الشركة</h2>
+<form id="jf" novalidate><label for="jn">الاسم</label><input id="jn" autocomplete="name">
+<label for="ji">حسابك على إنستغرام</label><input id="ji" dir="ltr" placeholder="@username" autocapitalize="none">
+<label for="jr">الوظيفة المطلوبة</label><select id="jr"><option value="">اختر الوظيفة</option><option>مصمم فيديوهات وصور للشركة</option><option>مانجر للفرق والمغنيين (Manager)</option><option>صحفي ينزل أخبار عن الشركة</option><option>منتج أغاني</option><option>مدرب للفرق</option></select>
+<div class="msg" id="jm"></div><button class="btn" style="width:100%;margin-top:12px" id="jb">تقديم طلب التوظيف</button>
+<p class="note">للتحقق من حالة طلبك، افتح صفحة الترسيم وسيظهر قسم "تحقّق من حالة طلبك".</p></form></div>
+
+<div class="page" id="night"><h2>🏆 حفل الجوائز الكبرى: AURORA NIGHT</h2>
+<div class="card"><p>حفل على نظام MAMA وMMA. <b>الترشيح عن طريق الشركات فقط</b>، ولا نقبل أي مشارك غير تابع لشركة. التصويت للفانز يفتح <b>15/12</b> ويغلق يوم الحفل <b>1/1/2027</b>، ولا يجوز التصويت لأكثر من مرشّح في نفس الفئة.</p>
+<div class="prz">🎁 <b>الجائزة:</b> 10 متابعين للفرقة أو الفنان الفائز + ترويج مجاني لمدة أسبوعين على حساب شركة أورورا.</div></div>
+<div class="card"><h2>🗳️ التصويت</h2><p id="vnote" class="note" style="margin:0 0 8px"></p><div id="vlist"></div></div>
+<form id="nf" novalidate><h2>🏢 ترشيح (للشركات فقط)</h2>
+<label for="nc">اسم حساب الشركة</label><input id="nc" dir="ltr" placeholder="@company" autocapitalize="none">
+<label for="ng">اسم الفرقة / الفنان</label><input id="ng"><label for="ns">الأغنية المرشّحة</label><input id="ns">
+<label for="nk">فئة الجائزة</label><select id="nk"></select>
+<div class="card" style="margin-top:14px"><b class="gold">شروط التسجيل بالمسابقة</b><ol><li>تنزيل ستوري على حساب المتسابق بأنه سيشارك بالمسابقة.</li><li>متابعة حساب الشركة من حسابين.</li><li>التفاعل مع 3 منشورات للشركة.</li></ol></div>
+<label class="chk"><input type="checkbox" id="nt"><span>أؤكد التزامي بالشروط وصحة البيانات.</span></label>
+<div class="msg" id="nm"></div><button class="btn" style="width:100%;margin-top:12px" id="nb">تسجيل الترشيح</button><p class="note">الترشيح بيظهر بالتصويت بعد موافقة المديرة.</p></form>
+<div class="card" style="margin-top:18px"><h2>📸 لحظات وصور الحفل وفرق الشركة</h2><div class="gal" id="gal"></div></div></div>
+
+<div class="page" id="mc"><h2>🎶 البرنامج الأسبوعي: AURORA MC</h2>
+<div class="card"><p>برنامج موسيقي كل يوم <b>خميس</b> بنظام M Countdown / Music Core. التصويت يبدأ من بداية الأسبوع وينتهي يوم الخميس.</p><div class="prz">🎁 <b>الجائزة:</b> 4 متابعين + ترويج للأغنية الرابحة لمدة 3 أيام.</div></div>
+<div class="card" id="mcbox"><p class="note">لا يوجد تصويت حاليًا.</p></div></div>
+
+<div class="page" id="portal"><h2>🔒 بوابة مترسمي وموظفي أورورا</h2>
+<div class="card" id="plock"><p style="margin-bottom:6px">أدخل حسابك على إنستغرام (لازم تكون مقبولاً من المديرة).</p><input id="pi" dir="ltr" placeholder="@username" autocapitalize="none"><div style="margin-top:10px"><button class="btn" id="pb">دخول</button></div><div class="msg" id="pm"></div></div>
+<div id="pin" class="hid"><div class="flor"><div>🌸 ✨ 🌺 🌿 ✨ 🌸</div><h3 class="gold" style="margin:6px 0">أهلاً وسهلاً بانضمام نجومنا الجدد لعائلة AURORA!</h3><p id="pnew" style="font-size:13px"></p><div>🌿 🌸 ✨ 🌺 🌸 🌿</div></div>
+<div class="grid"><div class="card"><h2>⏰ المهام</h2><div id="tl"></div><div class="late"><b style="color:#ff8a93">⚠️ المتأخرون عن التسليم:</b><ul id="late" style="margin:4px 18px 0 0;font-size:12.5px"></ul></div></div>
+<div class="card"><h2>🎲 فعاليات الشركة</h2><p style="font-size:12.5px;color:var(--mu);margin-bottom:10px">قرعة لفناني الشركة. الفائز بينحط اسمه، والباقي بينزلوا كوفر لأسوأ أغنية مرت على التاريخ!</p><button class="btn" id="rb">🎰 ابدأ القرعة</button><div id="rr" class="note" style="font-size:14px;color:var(--g2)"></div></div></div></div></div>
+
+<div class="page" id="admin"><h2>👑 تحكم المديرة</h2>
+<div class="card" id="alock"><label for="ae">الإيميل</label><input id="ae" type="email" dir="ltr" autocomplete="username"><label for="ap">كلمة السر</label><input id="ap" type="password" dir="ltr" autocomplete="current-password"><div style="margin-top:10px"><button class="btn" id="ab">دخول</button></div><div class="msg" id="amsg"></div></div>
+<div id="ain" class="hid"><button class="bt no2" id="alo" style="margin-bottom:10px">تسجيل خروج</button>
+<div class="card"><h3>1. طلبات الترسيم والتوظيف</h3><div id="aapps"></div></div>
+<div class="card"><h3>2. ترشيحات AURORA NIGHT</h3><div id="anom"></div></div>
+<div class="card"><h3>3. مهمة جديدة لفرقة</h3><label for="tg">اسم الفرقة</label><input id="tg"><label for="tt">المهمة</label><input id="tt" placeholder="جهّزوا أغنية..."><label for="th">المدة بالساعات (72 = ثلاثة أيام)</label><input id="th" type="number" value="72"><div style="margin-top:8px"><button class="btn" id="tb">تنزيل المهمة</button></div><div id="atasks"></div></div>
+<div class="card"><h3>4. مواجهة AURORA MC</h3><label>الفرقة الأولى (الاسم - الأغنية - رابط الصورة)</label><input id="m1" placeholder="الاسم"><input id="m2" placeholder="الأغنية" style="margin-top:6px"><input id="m3" dir="ltr" placeholder="https://رابط الصورة" style="margin-top:6px"><label>الفرقة الثانية</label><input id="m4" placeholder="الاسم"><input id="m5" placeholder="الأغنية" style="margin-top:6px"><input id="m6" dir="ltr" placeholder="https://رابط الصورة" style="margin-top:6px"><label for="m7">نهاية التصويت</label><input id="m7" type="datetime-local"><div style="margin-top:8px"><button class="btn" id="mb">بدء المواجهة (يصفّر الأصوات)</button></div></div>
+<div class="card"><h3>5. صور الحفل والفرق</h3><label for="g1">رابط الصورة</label><input id="g1" dir="ltr" placeholder="https://"><label for="g2">وصف</label><input id="g2"><div style="margin-top:8px"><button class="btn" id="gb">إضافة</button></div><div id="agal"></div></div>
+<div class="msg" id="aout"></div></div></div>
+
+<div class="page" id="rules"><h2>الشروط والأحكام</h2>
+<div class="card"><h3>شروط التسجيل بالمسابقة</h3><ol><li>تنزيل ستوري على حساب المتسابق بأنه سيشارك بالمسابقة.</li><li>متابعة حساب الشركة من حسابين.</li><li>التفاعل مع 3 منشورات للشركة.</li></ol></div>
+<div class="card"><h3>شروط الترسيم</h3><ol><li>متابعة حساب الشركة.</li><li>التفاعل مع جميع المنشورات.</li><li>يُمنع منعًا باتًا أن يترسّم أي شخص من شركتنا في شركة أخرى، وسيتم كشف ذلك.</li><li>يُمنع التأخر في تسليم المشروع بدون سبب.</li></ol></div>
+<div class="card"><h3>أحكام عامة</h3><ol><li>الغش أو السلوك غير اللائق يؤدي إلى الاستبعاد.</li><li>قرارات اللجنة نهائية.</li><li>التصويت بصوت واحد لكل فئة.</li></ol></div></div>
+
+<div class="page" id="contact"><h2>تواصل معنا</h2><div class="card ctr"><p>حساب الشركة على إنستغرام</p><h3><a style="color:var(--g2)" href="https://instagram.com/aurora_ent_award" dir="ltr">@aurora_ent_award</a></h3></div></div>
+<footer>© 2026 أورورا للترفيه. جميع الحقوق محفوظة. · <a href="#admin" style="color:var(--mu)">دخول المديرة</a></footer>
+
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getAuth,signInAnonymously,signInWithEmailAndPassword,signOut,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import {getFirestore,doc,getDoc,setDoc,updateDoc,deleteDoc,collection,addDoc,getDocs,onSnapshot,query,where,orderBy,limit,writeBatch,increment,serverTimestamp,Timestamp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const app=initializeApp({apiKey:"AIzaSyDl91PTJ0ZK5qgQlRFRikMab9xZ-TwH9VM",authDomain:"aurora-c1f42.firebaseapp.com",projectId:"aurora-c1f42",storageBucket:"aurora-c1f42.firebasestorage.app",messagingSenderId:"429647967128",appId:"1:429647967128:web:913068c6f4a8ad17cf71ed"});
+const auth=getAuth(app),db=getFirestore(app),$=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nh=v=>v.trim().replace(/^@/,"").toLowerCase(),OK=/^[a-z0-9._]{1,30}$/;
+const show=(m,t,ok)=>{m.textContent=t;m.className="msg "+(ok?"ok":"err")};
+const CATS=["أفضل فوكال","أسرع رابر","فرقة السنة","أفضل فرقة جديدة","أفضل شركة","أفضل مصممة","أفضل منفردة","أفضل فرقة مختلطة","أفضل Cover","أفضل أغنية لفرقة حرة"];
+const VOPEN=Date.UTC(2026,11,14,21),VCLOSE=Date.UTC(2027,0,1,21);
+$("nk").innerHTML='<option value="">اختر الفئة</option>'+CATS.map((c,i)=>`<option value="${i}">${c}</option>`).join("");
+// routing
+const P=["home","enroll","jobs","night","mc","portal","admin","rules","contact"];
+function route(){let h=(location.hash||"#home").slice(1);if(!P.includes(h))h="home";document.querySelectorAll(".page").forEach(p=>p.classList.toggle("on",p.id===h));document.querySelectorAll(".links a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+h));$("lk").classList.remove("open");scrollTo(0,0)}
+addEventListener("hashchange",route);route();$("bg").onclick=()=>$("lk").classList.toggle("open");
+// auth
+let uid=null,admin=false,unsubA=[];
+onAuthStateChanged(auth,u=>{if(!u){signInAnonymously(auth).catch(()=>{});return}uid=u.uid;admin=!u.isAnonymous;$("alock").classList.toggle("hid",admin);$("ain").classList.toggle("hid",!admin);unsubA.forEach(f=>f());unsubA=[];if(admin)startAdmin()});
+// forms: enrollment / jobs
+async function apply(type,h,extra,m,ok){try{await setDoc(doc(db,"apps",type+"_"+h),{type,handle:h,status:"pending",createdAt:serverTimestamp(),...extra});show(m,ok,1);return 1}catch(e){show(m,e.code==="permission-denied"?"هذا الحساب قدّم طلبًا من قبل. تحقّق من حالته من قسم حالة الطلب.":"حدث خطأ. حاول مرة أخرى.",0)}}
+$("eb").onclick=async e=>{e.preventDefault();const m=$("em"),h=nh($("ei").value);if(!OK.test(h))return show(m,"يرجى إدخال حساب إنستغرام صحيح.",0);if(!$("ec").checked)return show(m,"يرجى الموافقة على شروط الترسيم.",0);if(await apply("debut",h,{},m,"شكرًا! تم استلام طلب الترسيم. تابع حالته من قسم الحالة."))$("ei").value="";};
+$("jb").onclick=async e=>{e.preventDefault();const m=$("jm"),n=$("jn").value.trim(),h=nh($("ji").value),r=$("jr").value;if(n.length<3)return show(m,"يرجى إدخال الاسم.",0);if(!OK.test(h))return show(m,"يرجى إدخال حساب إنستغرام صحيح.",0);if(!r)return show(m,"يرجى اختيار الوظيفة.",0);await apply("job",h,{name:n,role:r},m,"شكرًا! تم استلام طلبك. تابع حالته من صفحة الترسيم.")};
+async function status(type){const m=$("sm"),h=nh($("si").value);if(!OK.test(h))return show(m,"أدخل حسابًا صحيحًا.",0);try{const s=await getDoc(doc(db,"apps",type+"_"+h));if(!s.exists())return show(m,"ما في طلب بهالحساب.",0);const st=s.data().status;show(m,st==="accepted"?"✅ تم القبول":st==="rejected"?"❌ لم يتم القبول":"⏳ قيد المراجعة",st==="accepted")}catch(e){show(m,"حدث خطأ.",0)}}
+$("sb1").onclick=()=>status("debut");$("sb2").onclick=()=>status("job");
+// nominations + voting
+$("nb").onclick=async e=>{e.preventDefault();const m=$("nm"),c=nh($("nc").value),g=$("ng").value.trim(),s=$("ns").value.trim(),k=$("nk").value;if(!OK.test(c))return show(m,"يرجى إدخال حساب الشركة بشكل صحيح.",0);if(g.length<2||s.length<2||k==="")return show(m,"يرجى تعبئة جميع الحقول.",0);if(!$("nt").checked)return show(m,"يرجى الموافقة على الشروط.",0);try{await addDoc(collection(db,"nominations"),{company:c,group:g,song:s,cat:k,status:"pending",votes:0,createdAt:serverTimestamp()});show(m,"شكرًا! تم تسجيل الترشيح وهو بانتظار موافقة المديرة.",1);$("ng").value=$("ns").value=""}catch(e){show(m,"حدث خطأ. حاول مرة أخرى.",0)}};
+const now=()=>Date.now();
+$("vnote").textContent=now()<VOPEN?"التصويت يفتح يوم 15/12.":now()>VCLOSE?"انتهى التصويت.":"التصويت مفتوح حتى 1/1/2027. صوت واحد لكل فئة.";
+onSnapshot(query(collection(db,"nominations"),where("status","==","approved")),s=>{const by={};s.forEach(d=>{(by[d.data().cat]=by[d.data().cat]||[]).push({id:d.id,...d.data()})});$("vlist").innerHTML=CATS.map((c,i)=>by[i]?`<h3 style="margin-top:12px">${c}</h3>`+by[i].map(n=>`<button class="vb" data-id="${n.id}" data-c="${i}">🗳️ ${esc(n.group)} — <small>${esc(n.song)}</small> <small dir="ltr">(@${esc(n.company)})</small></button>`).join(""):"").join("")||'<p class="note">لا توجد ترشيحات معتمدة بعد.</p>'});
+$("vlist").onclick=async e=>{const b=e.target.closest(".vb");if(!b)return;const t=now();if(t<VOPEN||t>VCLOSE)return alert("التصويت غير مفتوح حاليًا.");if(!uid)return alert("جاري التحميل، حاول بعد لحظة.");const c=b.dataset.c,vid=uid+"_"+c;try{if((await getDoc(doc(db,"votes",vid))).exists())return alert("صوّتّ بهالفئة من قبل.");const w=writeBatch(db);w.set(doc(db,"votes",vid),{cat:c,nom:b.dataset.id,uid,createdAt:serverTimestamp()});w.update(doc(db,"nominations",b.dataset.id),{votes:increment(1)});await w.commit();alert("تم تسجيل صوتك ✅")}catch(err){alert("تعذّر التصويت.")}};
+// gallery
+onSnapshot(query(collection(db,"gallery"),orderBy("createdAt","desc")),s=>{const a=[],g=[];s.forEach(d=>{const x=d.data(),h=`<figure><img src="${esc(x.url)}" alt="" onerror="this.style.display='none'"><div>${esc(x.caption)}</div>`;g.push(h+"</figure>");a.push(`<div class="row"><small>${esc(x.caption||x.url).slice(0,40)}</small><button class="bt no2" data-g="${d.id}">حذف</button></div>`)});$("gal").innerHTML=g.join("")||'<p class="note">قريبًا.</p>';$("agal").innerHTML=a.join("")});
+// MC battle
+let mc=null;
+onSnapshot(doc(db,"mc","current"),s=>{mc=s.exists()?s.data():null;drawMC()});
+function drawMC(){const b=$("mcbox");if(!mc)return b.innerHTML='<p class="note">لا يوجد تصويت حاليًا.</p>';const end=mc.end.toMillis(),t=now(),open=t<end,A=mc.votesA||0,B=mc.votesB||0,tot=A+B||1;const side=(k,n,so,im,v)=>`<div class="side"><img src="${esc(im)}" alt="" onerror="this.style.visibility='hidden'"><h3>${esc(n)}</h3><p>${esc(so)}</p><div class="big">${v}</div><small>${Math.round(v*100/tot)}%</small>${open?`<br><button class="btn" style="margin-top:6px" data-p="${k}">صوّت</button>`:""}</div>`;
+const cd=Math.max(0,end-t),w=A===B?"تعادل!":(A>B?mc.aName:mc.bName);b.innerHTML=`<div class="vs">${side("A",mc.aName,mc.aSong,mc.aImg,A)}<div class="vsb">VS</div>${side("B",mc.bName,mc.bSong,mc.bImg,B)}</div><p class="ctr note" style="font-size:14px">${open?"ينتهي التصويت خلال "+Math.floor(cd/36e5)+"س "+Math.floor(cd%36e5/6e4)+"د "+Math.floor(cd%6e4/1e3)+"ث":"🏆 الفائز: <b class='gold'>"+esc(w)+"</b>"}</p>`}
+setInterval(drawMC,1000);
+$("mcbox").onclick=async e=>{const b=e.target.closest("[data-p]");if(!b||!mc||!uid)return;const k=b.dataset.p,vid=uid+"_"+mc.w;try{if((await getDoc(doc(db,"mcvotes",vid))).exists())return alert("صوّتّ هالأسبوع من قبل.");const w=writeBatch(db);w.set(doc(db,"mcvotes",vid),{w:mc.w,pick:k,uid,createdAt:serverTimestamp()});w.update(doc(db,"mc","current"),k==="A"?{votesA:increment(1)}:{votesB:increment(1)});await w.commit()}catch(err){alert("تعذّر التصويت.")}};
+// members portal
+let me=null,tasks=[];
+function enter(h){me=h;$("plock").classList.add("hid");$("pin").classList.remove("hid");try{localStorage.setItem("me",h)}catch(e){}
+onSnapshot(query(collection(db,"members"),orderBy("joinedAt","desc"),limit(3)),s=>{const n=[];s.forEach(d=>n.push("@"+d.data().handle));$("pnew").textContent=n.length?"نرحب بـ "+n.join(" ، "):"نرحب بجميع المترسمين والموظفين الجدد."});
+onSnapshot(query(collection(db,"tasks"),orderBy("deadline")),s=>{tasks=[];s.forEach(d=>tasks.push({id:d.id,...d.data()}));drawTasks()})}
+function drawTasks(){const t=now(),late=[];$("tl").innerHTML=tasks.map(x=>{const dl=x.deadline.toMillis(),left=dl-t;let st;if(x.done)st="✅ تم التسليم";else if(left<=0){st="❌ متأخر";late.push(x.group)}else st="⏳ باقي "+Math.floor(left/36e5)+"س "+Math.floor(left%36e5/6e4)+"د";return `<div class="row"><div><b>${esc(x.group)}</b><br><small>${esc(x.title)}</small></div><div>${st}${x.done?"":` <button class="bt ok2" data-d="${x.id}">تم</button>`}</div></div>`}).join("")||'<p class="note">لا توجد مهام حاليًا.</p>';$("late").innerHTML=[...new Set(late)].map(g=>`<li>${esc(g)}</li>`).join("")||"<li>لا يوجد متأخرون.</li>"}
+setInterval(()=>{if(me)drawTasks()},30000);
+$("tl").onclick=async e=>{const b=e.target.closest("[data-d]");if(!b)return;try{await updateDoc(doc(db,"tasks",b.dataset.d),{done:true,doneAt:serverTimestamp()})}catch(err){alert("تعذّر التحديث.")}};
+$("pb").onclick=async()=>{const m=$("pm"),h=nh($("pi").value);if(!OK.test(h))return show(m,"أدخل حسابًا صحيحًا.",0);try{const s=await getDoc(doc(db,"members",h));s.exists()?enter(h):show(m,"هذا الحساب غير مقبول بعد، تابع حالة طلبك من صفحة الترسيم.",0)}catch(e){show(m,"حدث خطأ.",0)}};
+try{const h=localStorage.getItem("me");if(h)getDoc(doc(db,"members",h)).then(s=>{if(s.exists())enter(h)})}catch(e){}
+$("rb").onclick=async()=>{const s=await getDocs(query(collection(db,"members"),where("kind","==","artist")));const a=[];s.forEach(d=>a.push(d.data().handle));if(a.length<2)return $("rr").textContent="لازم فنانَين على الأقل.";const w=a[Math.floor(Math.random()*a.length)];$("rr").innerHTML="🏆 الفائز: <b>@"+esc(w)+"</b><br>والباقي: كوفر لأسوأ أغنية مرت على التاريخ 😈"};
+// admin
+$("ab").onclick=async()=>{const m=$("amsg");try{await signInWithEmailAndPassword(auth,$("ae").value.trim(),$("ap").value);$("ap").value=""}catch(e){show(m,"الإيميل أو كلمة السر غير صحيحة.",0)}};
+$("alo").onclick=()=>signOut(auth);
+const out=(t,ok)=>show($("aout"),t,ok);
+function startAdmin(){
+unsubA.push(onSnapshot(collection(db,"apps"),s=>{const r=[];s.forEach(d=>{const x=d.data();r.push(`<div class="row"><div><b dir="ltr">@${esc(x.handle)}</b> <small>${x.type==="debut"?"ترسيم":"توظيف: "+esc(x.role)+" — "+esc(x.name)}</small><br><small>${{pending:"⏳ قيد المراجعة",accepted:"✅ تم القبول",rejected:"❌ لم يتم القبول"}[x.status]}</small></div><div><button class="bt ok2" data-a="${d.id}" data-s="accepted">قبول</button><button class="bt no2" data-a="${d.id}" data-s="rejected">رفض</button></div></div>`)});$("aapps").innerHTML=r.join("")||'<p class="note">لا توجد طلبات.</p>'},e=>out("تعذّر تحميل الطلبات. تأكدي من قواعد Firestore وإيميل المديرة.",0)));
+unsubA.push(onSnapshot(query(collection(db,"nominations"),where("status","==","pending")),s=>{const r=[];s.forEach(d=>{const x=d.data();r.push(`<div class="row"><div><b>${esc(x.group)}</b> — ${esc(x.song)}<br><small>${CATS[x.cat]} · @${esc(x.company)}</small></div><div><button class="bt ok2" data-n="${d.id}">اعتماد</button><button class="bt no2" data-nd="${d.id}">حذف</button></div></div>`)});$("anom").innerHTML=r.join("")||'<p class="note">لا توجد ترشيحات معلّقة.</p>'}));
+unsubA.push(onSnapshot(query(collection(db,"tasks"),orderBy("deadline")),s=>{const r=[];s.forEach(d=>r.push(`<div class="row"><small>${esc(d.data().group)}: ${esc(d.data().title)} ${d.data().done?"✅":""}</small><button class="bt no2" data-t="${d.id}">حذف</button></div>`));$("atasks").innerHTML=r.join("")}))}
+document.addEventListener("click",async e=>{const t=e.target;if(!admin)return;try{
+if(t.dataset.a){const id=t.dataset.a,st=t.dataset.s,s=await getDoc(doc(db,"apps",id)),x=s.data(),w=writeBatch(db);w.update(doc(db,"apps",id),{status:st});if(st==="accepted")w.set(doc(db,"members",x.handle),{handle:x.handle,kind:x.type==="debut"?"artist":"staff",role:x.role||"",joinedAt:serverTimestamp()});else w.delete(doc(db,"members",x.handle));await w.commit()}
+else if(t.dataset.n)await updateDoc(doc(db,"nominations",t.dataset.n),{status:"approved"});
+else if(t.dataset.nd)await deleteDoc(doc(db,"nominations",t.dataset.nd));
+else if(t.dataset.t)await deleteDoc(doc(db,"tasks",t.dataset.t));
+else if(t.dataset.g)await deleteDoc(doc(db,"gallery",t.dataset.g))}catch(err){out("تعذّر تنفيذ العملية.",0)}});
+$("tb").onclick=async()=>{const g=$("tg").value.trim(),t=$("tt").value.trim(),h=+$("th").value;if(!g||!t||!(h>0))return out("عبّي كل الحقول.",0);try{await addDoc(collection(db,"tasks"),{group:g,title:t,deadline:Timestamp.fromMillis(now()+h*36e5),done:false});$("tg").value=$("tt").value="";out("تم تنزيل المهمة.",1)}catch(e){out("تعذّر الحفظ.",0)}};
+$("gb").onclick=async()=>{const u=$("g1").value.trim();if(!/^https?:\/\//.test(u))return out("حط رابط صورة صحيح يبدأ بـ https",0);try{await addDoc(collection(db,"gallery"),{url:u,caption:$("g2").value.trim(),createdAt:serverTimestamp()});$("g1").value=$("g2").value="";out("تمت الإضافة.",1)}catch(e){out("تعذّر الحفظ.",0)}};
+$("mb").onclick=async()=>{const v=$("m7").value;if(!$("m1").value.trim()||!$("m4").value.trim()||!v)return out("عبّي أسماء الفرقتين ونهاية التصويت.",0);const end=new Date(v);if(!(end>new Date()))return out("نهاية التصويت لازم تكون بالمستقبل.",0);try{await setDoc(doc(db,"mc","current"),{aName:$("m1").value.trim(),aSong:$("m2").value.trim(),aImg:$("m3").value.trim(),bName:$("m4").value.trim(),bSong:$("m5").value.trim(),bImg:$("m6").value.trim(),w:String(now()),start:Timestamp.fromMillis(now()-6e4),end:Timestamp.fromDate(end),votesA:0,votesB:0});out("بدأت المواجهة.",1)}catch(e){out("تعذّر الحفظ.",0)}};
+</script></body></html>
